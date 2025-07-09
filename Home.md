@@ -1,4 +1,5 @@
-![image](https://github.com/user-attachments/assets/09c76087-d7c6-4543-b261-e21a0985a907)
+![image](https://github.com/user-attachments/assets/e292f176-4d6d-4942-9870-b03c19f910bf)
+
 
            Welcome to the REFAMISHED WIKI to help you THRIVE!!!
 
