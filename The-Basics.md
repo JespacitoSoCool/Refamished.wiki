@@ -36,11 +36,13 @@ On the topic of animals, food is plentiful and wont be your biggest crutch all f
 
 Crafting your basic tools takes sharp stones and stones! You must bang them together to make your heads! Look up the recipes in EMI if your confused, they take longer and the sharpener can not be used when making tool heads:
 
+![image](https://github.com/user-attachments/assets/0317ac80-3d22-4659-8c0d-24f7325dd7b6)
+
 Stone tools including the pick if their heads are crafting can be made in your 2x2 grid with string, a stick, and the head! (despite the pickaxe being made in the 2x2 the head still requires a crafting stump)
 
 Qualities: tools have a chance to get a random quality when made depending on your artisanary skill. Press K to show all your skills and pin them if you’d like!
 
-
+![image](https://github.com/user-attachments/assets/1684e8c1-f2c4-4cb2-b617-70bb267a4db1)
 
 artisanary will lock recipes such as iron or copper if you do not have the right level, so craft craft craft more tools to get that up! Or else you will be petrified in the stone age forever.
 
