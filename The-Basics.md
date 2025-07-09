@@ -37,8 +37,7 @@ On the topic of animals, food is plentiful and wont be your biggest crutch all f
 Crafting your basic tools takes sharp stones and stones! You must bang them together to make your heads! Look up the recipes in EMI if your confused, they take longer and the sharpener can not be used when making tool heads:
 
 ![image](https://github.com/user-attachments/assets/6975f687-f01e-43a9-903e-fcfd32dd83a2)
-![image](https://github.com/user-attachments/assets/09530e84-00fa-4a0d-860a-0949dbbe4167)
-
+![ezgif-8a5b1bc9bb578e](https://github.com/user-attachments/assets/14162139-a2a7-4d74-9847-e90ac33587fa)
 
 Stone tools including the pick if their heads are crafting can be made in your 2x2 grid with string, a stick, and the head! (despite the pickaxe being made in the 2x2 the head still requires a crafting stump)
 
