@@ -1,3 +1,5 @@
+# The start point of casting stones
+
 The world's a dastardly and dangerous place!
 You don't belong here and will surely succumb
 To the dangers if you don't know how to start off!
@@ -18,6 +20,10 @@ After you make those branches into TWO pointy sticks go find a boulder or some e
 [this is a boulder, they generate in many biomes tho some change the material to sandstone or gravel]
 
 Boulders aren't something to forget about as they are integral to your progression because they hold a special prize in the middle!
+
+***
+
+# Stone, Chipping, Sharpeners
 
 After getting some rocks, how about we make some sharp stones! Just put 2 in your 2x2 crafting grid and hold right click to hit them together! Don't hold them too long or hit them too soon! Or you’ll miss, which isn't a good thing! Best to keep getting those perfect hits!
 
@@ -45,11 +51,19 @@ Crafting your basic tools takes sharp stones and stones! You must bang them toge
 
 Stone tools including the pick if their heads are crafting can be made in your 2x2 grid with string, a stick, and the head! (despite the pickaxe being made in the 2x2 the head still requires a crafting stump)
 
-Qualities: tools have a chance to get a random quality when made depending on your artisanary skill. Press K to show all your skills and pin them if you’d like!
+***
+
+# Skills and Qualities
+
+Tools have a chance to get a random quality when made depending on your artisanary skill. Press K to show all your skills and pin them if you’d like!
 
 ![image](https://github.com/user-attachments/assets/1684e8c1-f2c4-4cb2-b617-70bb267a4db1)
 
-artisanary will lock recipes such as iron or copper if you do not have the right level, so craft craft craft more tools to get that up! Or else you will be petrified in the stone age forever.
+Artisanry will lock recipes such as iron or copper if you do not have the right level, so craft craft craft more tools to get that up! Or else you will be petrified in the stone age forever.
+
+***
+
+# Side Note
 
 Progression is changed so iron can not be mined! Go get that sweet copper ore buddy because its needed! Copper can mine strata 1 and 2 and iron can mine strata 3 due to the changes.
 
