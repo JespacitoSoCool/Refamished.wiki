@@ -5,9 +5,9 @@
 
 -------------------- What the sigma is Refamished? --------------------
 
-Refamished is a BETTER THAN WOOOOLVEEEEES COMMUNITY EDITION 3.0
-A mod Originated from SUPER BETTER THAN WOLVES (YOU SHOULD TRY IT!)
+Refamished is a BETTER THAN WOOOOLVEEEEES COMMUNITY EDITION 3.0.
+A mod Originated from SUPER BETTER THAN WOLVES (YOU SHOULD TRY IT!).
 This project isn't that serious, but meh....
-All started with the desire to have diamond shears on SBTW
+All started with the desire to have diamond shears on SBTW.
 
 hi
