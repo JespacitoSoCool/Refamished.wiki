@@ -11,17 +11,17 @@ A bush gives 3 sticks always so you will have just enough to get your first ston
 
 After you make those branches into TWO pointy sticks go find a boulder or some exposed stone!
 
+![image](https://github.com/user-attachments/assets/9ec7f10a-9252-47c7-97de-b2461352059f)
+
 [this is a boulder, they generate in many biomes tho some change the material to sandstone or gravel]
 
 Boulders aren't something to forget about as they are integral to your progression because they hold a special prize in the middle!
 
 After getting some rocks, how about we make some sharp stones! Just put 2 in your 2x2 crafting grid and hold right click to hit them together! Don't hold them too long or hit them too soon! Or you’ll miss, which isn't a good thing! Best to keep getting those perfect hits!
 
-
-[gif dosent work sobb ToT]
-
-
 Use rocks to knap flint like sharpening rocks! This makes flint knifes! Put them in your 2x2 with a normal stick for a sharpener! This uses zero hunger and is quite fast!
+
+![image](https://github.com/user-attachments/assets/e26722fa-3931-420c-92e3-7679d9417d69)
 
 This tool is NOT optional if you want to not suffer!
 
@@ -36,7 +36,9 @@ On the topic of animals, food is plentiful and wont be your biggest crutch all f
 
 Crafting your basic tools takes sharp stones and stones! You must bang them together to make your heads! Look up the recipes in EMI if your confused, they take longer and the sharpener can not be used when making tool heads:
 
-![image](https://github.com/user-attachments/assets/0317ac80-3d22-4659-8c0d-24f7325dd7b6)
+![image](https://github.com/user-attachments/assets/6975f687-f01e-43a9-903e-fcfd32dd83a2)
+![image](https://github.com/user-attachments/assets/09530e84-00fa-4a0d-860a-0949dbbe4167)
+
 
 Stone tools including the pick if their heads are crafting can be made in your 2x2 grid with string, a stick, and the head! (despite the pickaxe being made in the 2x2 the head still requires a crafting stump)
 
