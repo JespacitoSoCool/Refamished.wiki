@@ -3,8 +3,7 @@ Dense Stone breaks without no Stage, breaking it immediately
 
 ![image](https://github.com/user-attachments/assets/d63f8fb5-e760-4841-956c-922077475a87)
 
-## Metalic Anvils
-
+# Metalic Anvils
 
 ***
 (for base Anvils, extra slots, greater quality reroll and unlocks greater metalic tools )
@@ -40,6 +39,7 @@ Stone will be able to reroll stone tools at the cost of 1 durability of the item
 
 Metalic will require a metal tool and a nugget (steel ingot for diamond tools)
 
+***
 # Planning and Smithing
 
 Put materials on the anvil and buttons will appear on the left of the anvil inventory
