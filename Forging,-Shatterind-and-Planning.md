@@ -58,3 +58,12 @@ Strength is represented by color : Green-Light / Orange-Hard / Red-Brute
 
 ![image](https://github.com/user-attachments/assets/59e7572d-9d97-4f26-8561-2f8b265a8461)
 ![image](https://github.com/user-attachments/assets/4742c704-77af-4767-86de-2761b1797a59)
+![image](https://github.com/user-attachments/assets/8d5ce464-bbd5-41ab-a3db-f859bb51fc64)
+
+To forge the item, you need to switch between items, and then do an action (strength), take note that the other progress bars will decrease.
+
+Your goal is to make all three bars end in their respective flag / window
+
+![ezgif-12bbcf9fa605d9](https://github.com/user-attachments/assets/f3458700-e3c4-4e02-b31c-4a91626e8ddf)
+
+And that's pretty much it!
