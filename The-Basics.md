@@ -1,0 +1,49 @@
+The world's a dastardly and dangerous place!
+You don't belong here and will surely succumb
+To the dangers if you don't know how to start off!
+
+Upon spawning into the world, your first goal is to look for bushes!
+
+[this is a bush with branches on the floor]
+
+The bush will be your main way of getting those sharp pointy sticks!
+A bush gives 3 sticks always so you will have just enough to get your first stone, if you see any branches on the ground pick em up too if you cant find a bush!
+
+After you make those branches into TWO pointy sticks go find a boulder or some exposed stone!
+
+[this is a boulder, they generate in many biomes tho some change the material to sandstone or gravel]
+
+Boulders aren't something to forget about as they are integral to your progression because they hold a special prize in the middle!
+
+After getting some rocks, how about we make some sharp stones! Just put 2 in your 2x2 crafting grid and hold right click to hit them together! Don't hold them too long or hit them too soon! Or you’ll miss, which isn't a good thing! Best to keep getting those perfect hits!
+
+
+[gif dosent work sobb ToT]
+
+
+Use rocks to knap flint like sharpening rocks! This makes flint knifes! Put them in your 2x2 with a normal stick for a sharpener! This uses zero hunger and is quite fast!
+
+This tool is NOT optional if you want to not suffer!
+
+Sheep are integeral as you can use a flint sharpener and 1 wool to make a progressive recipe! Turning tool into string!
+
+
+A day 1 axe is almost guaranteed if your fast enough!
+
+On the topic of animals, food is plentiful and wont be your biggest crutch all food has received buffs.
+
+
+
+Crafting your basic tools takes sharp stones and stones! You must bang them together to make your heads! Look up the recipes in EMI if your confused, they take longer and the sharpener can not be used when making tool heads:
+
+Stone tools including the pick if their heads are crafting can be made in your 2x2 grid with string, a stick, and the head! (despite the pickaxe being made in the 2x2 the head still requires a crafting stump)
+
+Qualities: tools have a chance to get a random quality when made depending on your artisanary skill. Press K to show all your skills and pin them if you’d like!
+
+
+
+artisanary will lock recipes such as iron or copper if you do not have the right level, so craft craft craft more tools to get that up! Or else you will be petrified in the stone age forever.
+
+Progression is changed so iron can not be mined! Go get that sweet copper ore buddy because its needed! Copper can mine strata 1 and 2 and iron can mine strata 3 due to the changes.
+
+Copper is more plentiful in veins AND can drop up to 2 chunks at once if your lucky!
