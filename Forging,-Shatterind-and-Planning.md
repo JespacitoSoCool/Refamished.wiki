@@ -3,7 +3,11 @@ Dense Stone breaks without no Stage, breaking it immediately
 
 ![image](https://github.com/user-attachments/assets/d63f8fb5-e760-4841-956c-922077475a87)
 
-## Metalic Anvils (for base Anvils, extra slots, greater quality reroll and unlocks greater metalic tools# )
+## Metalic Anvils
+
+
+***
+(for base Anvils, extra slots, greater quality reroll and unlocks greater metalic tools )
 
 ![image](https://github.com/user-attachments/assets/6022e371-b23b-4c99-b2cc-0b6f1fa19738)
 Copper Anvil
