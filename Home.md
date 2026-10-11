@@ -1,8 +1,10 @@
 <img width="800" height="500" alt="image" src="https://github.com/user-attachments/assets/911ee965-5af5-49d2-8bf9-613bece3927a" />
 
+# This github wiki will be kept for a while until the new Refamished wiki has more polished features!
+
 ***
 
-                            Welcome to the REFAMISHED WIKI to help you THRIVE!!!
+                            ..
 
 ***
 
