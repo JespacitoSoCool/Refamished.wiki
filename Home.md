@@ -1,4 +1,4 @@
-<img width="800" height="500" alt="image" src="https://github.com/user-attachments/assets/911ee965-5af5-49d2-8bf9-613bece3927a" />
+<img width="1074" height="650" alt="image" src="https://github.com/user-attachments/assets/c60f8534-6e63-4f15-9659-4e83bde8584e" />
 
 # This github wiki will be kept for a while until the new Refamished wiki has more polished features!
 
